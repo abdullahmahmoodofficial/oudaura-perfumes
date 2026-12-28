@@ -1,0 +1,190 @@
+<!doctype html>
+<!--
+  OudAura Perfumes — Website #42 of the 100 Websites Challenge
+  Built by Abdullah Mahmood. See README.md for details.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Order Online — OudAura Perfumes, Lahore | #42</title>
+<meta name="description" content="Order online from OudAura Perfumes, Gulberg III, Lahore — pick a fragrance and size, choose your delivery, see the price live, and confirm on WhatsApp." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<div class="notice-strip">
+  <div class="wrap">
+    <span><span class="pulse"></span>&nbsp; <b>Free Delivery</b> — on all orders over Rs. 8,000, across Pakistan.</span>
+    <span>Order now: <a href="tel:+923004567890">0300 456 7890</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html" aria-label="OudAura Perfumes home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2h4"/><path d="M11 2v3.2"/><path d="M12 5.2 9.5 8v10a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2V8L12 5.2Z"/><path d="M9.5 12h5"/></svg>
+      </span>
+      <span><b>OudAura</b><small>PERFUMES</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="index.html" data-page="index" >Home</a>
+      <a href="fragrances.html" data-page="fragrances" >Fragrances</a>
+      <a href="gallery.html" data-page="gallery" >Gallery</a>
+      <a href="order.html" data-page="order" class="active">Order</a>
+      <a href="about.html" data-page="about" >About</a>
+      <a href="contact.html" data-page="contact" >Contact</a>
+    </nav>
+    <span class="challenge-tag">100 WEBSITES CHALLENGE · #42</span>
+    <a class="btn btn-primary" href="order.html">Order Now</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+  </div>
+</header>
+<main id="top">
+
+<div class="page-hero">
+  <div class="wrap">
+    <span class="chip">Order Online</span>
+    <h1>Order in under two minutes</h1>
+    <p class="lead">Pick your fragrance, choose your size, pick your delivery — and watch the price update live. You get an order reference instantly and a WhatsApp confirmation in one tap. Cash on delivery available.</p>
+  </div>
+</div>
+
+<section class="block" style="padding-top:34px">
+  <div class="wrap">
+    <div class="steps">
+      <div class="step"><b>1</b><div><strong>Pick fragrance &amp; size</strong><small>Choose a fragrance and 100 ml or 50 ml — the price updates live.</small></div></div>
+      <div class="step"><b>2</b><div><strong>Pick your delivery</strong><small>Same-day in Lahore, nationwide in 2–4 days, or free store pickup — free over Rs. 8,000.</small></div></div>
+      <div class="step"><b>3</b><div><strong>Confirm on WhatsApp</strong><small>Submit the form, get your OA reference, and confirm in one tap.</small></div></div>
+    </div>
+
+    <div class="book-grid">
+      <div class="panel">
+        <h3>Your order</h3>
+        <p class="sub">All fields are required. No payment is taken online — cash on delivery, or pay at the boutique.</p>
+        <form id="bookForm" novalidate>
+          <label class="fl">Choose your fragrance</label>
+          <div class="pet-pick" id="svcPick" style="margin-bottom:18px">
+<button type="button" data-svc="Oud Royale" data-fee="8500" class="active">Oud Royale · Rs. 8,500</button>
+            <button type="button" data-svc="Saffron Noir" data-fee="9500">Saffron Noir · Rs. 9,500</button>
+            <button type="button" data-svc="Vanilla Oud" data-fee="7000">Vanilla Oud · Rs. 7,000</button>
+            <button type="button" data-svc="Amber Nights" data-fee="6500">Amber Nights · Rs. 6,500</button>
+            <button type="button" data-svc="Wood &amp; Spice" data-fee="6000">Wood &amp; Spice · Rs. 6,000</button>
+            <button type="button" data-svc="Rose Kashmir" data-fee="5500">Rose Kashmir · Rs. 5,500</button>
+            <button type="button" data-svc="Musk Blanc" data-fee="5000">Musk Blanc · Rs. 5,000</button>
+            <button type="button" data-svc="Citrus Breeze" data-fee="4500">Citrus Breeze · Rs. 4,500</button>
+            <button type="button" data-svc="Jasmine Dusk" data-fee="4000">Jasmine Dusk · Rs. 4,000</button>
+          </div>
+
+          <label class="fl">Choose your size</label>
+          <div class="pet-pick" id="sizePick" style="margin-bottom:18px">
+            <button type="button" data-size="100" class="active">100 ml — full price</button>
+            <button type="button" data-size="50">50 ml — half price</button>
+          </div>
+
+          <label class="fl">Choose your delivery</label>
+          <div class="pet-pick" id="delPick" style="margin-bottom:18px">
+            <button type="button" data-del="lahore" data-fee="200" class="active">Lahore Same-Day · Rs. 200</button>
+            <button type="button" data-del="nationwide" data-fee="350">Nationwide (2–4 days) · Rs. 350</button>
+            <button type="button" data-del="pickup" data-fee="0">Store Pickup · Free</button>
+          </div>
+
+          <label class="fl">Add a little extra (optional)</label>
+          <div class="pet-pick" id="addonPick" style="margin-bottom:18px">
+            <button type="button" data-addon="giftwrap">Gift Wrap + Rs. 300</button>
+            <button type="button" data-addon="samples">Extra Sample Set + Rs. 500</button>
+            <button type="button" data-addon="card">Handwritten Card + Rs. 200</button>
+          </div>
+
+          <div class="f-grid">
+            <div>
+              <label class="fl" for="bookDate">Preferred delivery date</label>
+              <input type="date" id="bookDate" />
+            </div>
+            <div>
+              <label class="fl" for="bookTime">Preferred time</label>
+              <select id="bookTime">
+                <option>10:00 AM</option>
+                <option>12:00 PM</option>
+                <option>2:00 PM</option>
+                <option>4:00 PM</option>
+                <option>6:00 PM</option>
+                <option>8:00 PM</option>
+              </select>
+            </div>
+            <div>
+              <label class="fl" for="clientName">Your name</label>
+              <input type="text" id="clientName" placeholder="e.g. Ali Hamza" autocomplete="name" />
+            </div>
+            <div>
+              <label class="fl" for="phone">Mobile number</label>
+              <input type="tel" id="phone" placeholder="e.g. 0300 123 4567" autocomplete="tel" />
+            </div>
+            <div class="full">
+              <label class="fl" for="address">Delivery address</label>
+              <textarea id="address" rows="2" placeholder="House, street, area, city… (not needed for store pickup)"></textarea>
+            </div>
+            <div class="full">
+              <label class="fl" for="notes">Anything we should know? (optional)</label>
+              <textarea id="notes" rows="2" placeholder="A gift message, a scent question, or anything else…"></textarea>
+            </div>
+          </div>
+          <button class="btn btn-primary" type="submit" style="margin-top:20px;width:100%;justify-content:center">Confirm Order →</button>
+          <div class="success" id="successBox" role="status"></div>
+          <p id="waWrap" hidden style="text-align:center;margin-top:14px">
+            <a class="btn btn-ghost" id="waLink" href="#" target="_blank" rel="noopener">💬 Confirm on WhatsApp</a>
+          </p>
+        </form>
+      </div>
+
+      <div class="summary">
+        <h3>Your order summary</h3>
+        <div class="sum-row"><span>Fragrance</span><b id="sumSvc">Oud Royale</b></div>
+        <div class="sum-row"><span>Size</span><b id="sumSty">100 ml</b></div>
+        <div class="sum-row"><span>Delivery</span><b id="sumDel">Lahore Same-Day</b></div>
+        <div class="sum-row"><span>Delivery date</span><b id="sumWhen">Select a date</b></div>
+        <div class="sum-row"><span>Fragrance price</span><b id="sumFee">Rs. 8,500</b></div>
+        <div class="sum-row"><span>Delivery fee</span><b id="sumDelFee">FREE</b></div>
+        <div class="sum-row"><span>Extras</span><b id="sumAddons">None</b></div>
+        <div class="sum-total"><span>Total (cash on delivery)</span><b id="sumTotal">Rs. 8,500</b></div>
+        <p style="font-size:13.5px;color:var(--muted);margin:14px 0 0">Delivery is FREE on orders over Rs. 8,000. Every order includes a free sample. Unopened bottles can be exchanged within 7 days.</p>
+        <p style="font-size:13.5px;color:var(--muted);margin:10px 0 0">Need to change or cancel? Call <a href="tel:+923004567890" style="font-weight:800">0300 456 7890</a> at least 3 hours before your delivery slot.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>OudAura Perfumes</h4>
+        <p>Luxury oud, floral and fresh fragrances in Lahore — blended in-house, delivered across Pakistan, cash on delivery.</p>
+        <p style="margin-top:14px"><b style="color:#fff">Boutique:</b><br /><a href="tel:+923004567890" style="display:inline;font-size:19px;font-weight:800;color:#fff">0300 456 7890</a></p>
+      </div>
+      <div><h4>Fragrances</h4>
+        <a href="fragrances.html">Oud Royale</a><a href="fragrances.html">Saffron Noir</a><a href="fragrances.html">Rose Kashmir</a><a href="fragrances.html">Citrus Breeze</a><a href="fragrances.html">Discovery Set</a>
+      </div>
+      <div><h4>Boutique</h4>
+        <a href="gallery.html">Gallery</a><a href="order.html">Order Online</a><a href="about.html">Gift Sets &amp; FAQs</a><a href="contact.html">Hours &amp; Location</a>
+      </div>
+      <div><h4>Contact</h4>
+        <a href="tel:+923004567890">0300 456 7890</a><a href="mailto:hello@oudaura.pk">hello@oudaura.pk</a><a href="contact.html">Ground Floor, Plaza 12, Main Boulevard, Gulberg III, Lahore</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 OudAura Perfumes. All rights reserved.</span>
+      <span>Website #42 — 100 Websites Challenge · Built by Abdullah Mahmood</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/script.js" defer></script>
+</body>
+</html>
